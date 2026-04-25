@@ -1,0 +1,22 @@
+.principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.texto {
+    flex: 2;
+}
+
+.imagen {
+    flex: 1;
+}
+
+
+.imagen img {
+    width: 100%;
+    height: auto; 
+    border-radius: 10px;
+}
